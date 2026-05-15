@@ -1,4 +1,4 @@
-
+Atlas VPN advanced App: smart-DNS & streaming-optimization offers the most advanced Atlas VPN app, with smart-DNS and streaming-optimization. Ideal for users who value privacy and
 
 
 
